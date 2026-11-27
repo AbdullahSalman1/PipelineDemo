@@ -5,7 +5,7 @@
   "main": "commitlint.config.js",
   "scripts": {
     "test": "node test.js",
-    "prepare": "husky"
+    "prepare": "husky || true"
   },
   "keywords": [],
   "author": "",
